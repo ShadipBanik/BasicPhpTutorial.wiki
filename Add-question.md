@@ -1,16 +1,16 @@
 # Some important step and code Add question page
 
-##steps
+## steps
 
- 1.here first insert question title and question.
- 2.then add ques level && question level using uniq row in database table row.
- 3.in php script anather query check duplicate ques level.
- 4.if duplicate level then select level id and insert level id only in map table.
- 5.else insert question level and select insert level id from insert query.
+ 1. here first insert question title and question.
+ 2. then add ques level && question level using uniq row in database table row.
+ 3. in php script anather query check duplicate ques level.
+ 4. if duplicate level then select level id and insert level id only in map table.
+ 5. else insert question level and select insert level id from insert query.
  6. insert in map table question insert id and question level id.
 
 ## screeshot 
-   <img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Add_role_pop_up.PNG?raw=true" width="500" height="300">&nbsp;
+   <img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Add_question.PNG?raw=true" width="500" height="300">&nbsp;
 
 ## Here php script using code
   `include '../include/connect.php';
