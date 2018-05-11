@@ -28,7 +28,7 @@
                  $temp=count($lvl_out);
                  for ($i=0; $i<=$temp-1 ; $i++) {                // echo "hi";
                  $rs=$lvl_out[$i];
-      
+                 // this for loop using mulitpule level add.
                  $check="SELECT lvl_name,lvl_ID FROM quslevel WHERE lvl_name='$rs'"; 
                  //this query check duplicate ques level
                  $chck_lvl=mysqli_query($conn,$check);
