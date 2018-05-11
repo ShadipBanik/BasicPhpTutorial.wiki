@@ -1,4 +1,4 @@
-#Welcome to the BasicPhpTutorial wiki!
+# Welcome to the BasicPhpTutorial wiki!
 
 ### installation
 
@@ -11,6 +11,35 @@
 7. After sql insertion succesfully you go to your browser and run this url `http://localhost/BasicPhpTutorial/`.
 8. Finish installation now you use this project.
 
-###Project Screenshot
+### Project Screenshot
 
-![Member_Registration]![Member_Registration_Role](https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Member_Registration_Role.PNG?raw=true)https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Member_Registration.PNG?raw=true
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Member_Registration.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Member_Registration_Role.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Member_login.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/After_Admin_login.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/After_user_login.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Admin_controller_page.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Sidebar_Home_activity.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Sidebar_Home_activity.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Select_number_input_type.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Select_output_type.png?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/GCD_of_two_number.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/LCM_of_two_number.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/GCD&LCM _Select _option.png?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/String_Manipulation.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/piramid_pattern.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Diamond_pattern.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Divisible_number.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Search_history.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Select_number_of_row.png?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Manual_search_option.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Role_activity.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Add_role_pop_up.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Add_question.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Duplicate_lvl_exist.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Multipule_level_add.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Level_Suggestion.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/All_question_activity.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Realtime_data_update.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Realtime_delete_qustion.PNG?raw=true" width="300" height="200">
+<img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/update_delete_level.PNG?raw=true" width="300" height="200">
