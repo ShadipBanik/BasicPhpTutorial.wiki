@@ -43,3 +43,18 @@
 <img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Realtime_data_update.PNG?raw=true" width="300" height="200">
 <img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Realtime_delete_qustion.PNG?raw=true" width="300" height="200">
 <img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/update_delete_level.PNG?raw=true" width="300" height="200">
+
+### Programming Language:
+
+*	HTML5
+* 	CSS 
+* 	JavaScript
+* 	JQuery
+* 	Bootstrap
+* 	PHP
+* 	MySQL
+* 	Apache server
+* 	Ajax
+### IDE requirement:
+* 	Atom
+* 	PhpStorm
