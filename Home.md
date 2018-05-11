@@ -2,7 +2,7 @@
 
 ### installation
 
-1. You download this clone [clone](git@github.com:ShadipBanik/BasicPhpTutorial.git)
+1. You download this clone .
 2. Move to localhost root  folder.
 3. Go to `phpmyadmin` and Create a Database `history`;
 4. Click  `import` tab and click `Chose File` button .
