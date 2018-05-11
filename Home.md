@@ -3,9 +3,9 @@
 ### installation
 
 1. You download this clone [clone](git@github.com:ShadipBanik/BasicPhpTutorial.git)
-2. Move to localhost/htdocs(for xammp) folder.
-3. Create a Database `history`;
-4. Click `import` tab and click `Chose File` button .
+2. Move to localhost root  folder.
+3. Go to `phpmyadmin` and Create a Database `history`;
+4. Click  `import` tab and click `Chose File` button .
 5. Select `history.sql` from this directory `BasicPhpTutorial\resources\sql`.
 6. After select sql file click `go` 
 7. After sql insertion succesfully you go to your browser and run this url `http://localhost/BasicPhpTutorial/`.
