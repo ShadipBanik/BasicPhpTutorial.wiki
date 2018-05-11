@@ -3,7 +3,7 @@
 ## steps
 
  1. here first insert question title and question.
- 2. then add ques level && question level using uniq row in database table row.
+ 2. then add ques level & question level use uniq key in database table row.
  3. in php script anather query check duplicate ques level.
  4. if duplicate level then select level id and insert level id only in map table.
  5. else insert question level and select insert level id from insert query.
@@ -13,15 +13,16 @@
    <img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Add_question.PNG?raw=true" width="500" height="300">&nbsp;
 
 ## Here php script using code
-  `include '../include/connect.php';
-        $qs_title = $_POST['qs_title'];
-        $qs_qus = $_POST['qs_qus'];
-        if($qs_title !=="" && $qs_qus !=="" && !empty($_POST['lvl_out']) ){
-        $lvl_out=$_POST['lvl_out'];
-        $query = "INSERT INTO `qustion` (title,qustion,create_date) VALUES ('$qs_title','$qs_qus',CURRENT_DATE)";
-        //here first insert question title and question
-        $run    = mysqli_query($conn, $query);
-        if($run == true)
+    <?php
+          include '../include/connect.php';
+          $qs_title = $_POST['qs_title'];
+          $qs_qus = $_POST['qs_qus'];
+          if($qs_title !=="" && $qs_qus !=="" && !empty($_POST['lvl_out']) ){
+          $lvl_out=$_POST['lvl_out'];
+          $query = "INSERT INTO `qustion` (title,qustion,create_date) VALUES ('$qs_title','$qs_qus',CURRENT_DATE)";
+          //here first insert question title and question
+          $run    = mysqli_query($conn, $query);
+          if($run == true)
         {
             $qus_id = mysqli_insert_id($conn);
                  $temp=count($lvl_out);
@@ -57,50 +58,52 @@
                 <button type="button" class="close" data-dismiss="alert">&times;</button>
                  Sucessfully add your question.
                 </div>';
-      }
-exit(mysqli_error($conn));
-}
-else{
-  echo '
-  <div class="alert alert-warning alert-dismissible ">
-  <button type="button" class="close" data-dismiss="alert">&times;</button>
-    Please fill up  your blank field!
-  </div>
-  ';
-}
-?>`
+              }
+         exit(mysqli_error($conn));
+         }
+      else{
+        echo '
+           <div class="alert alert-warning alert-dismissible ">
+           <button type="button" class="close" data-dismiss="alert">&times;</button>
+           Please fill up  your blank field!
+           </div>
+           ';
+         }
+      ?>
 
 ## Question level suugestion.
  
 ## screenshot
+
 <img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/Level_Suggestion.PNG?raw=true" width="500" height="300">&nbsp;
 
-### php script 
- `<?php
-include '../include/connect.php';
-if(!empty($_POST["keyword"])) {
-$query ="SELECT * FROM quslevel WHERE lvl_name like '" . $_POST["keyword"] ."%' ORDER BY lvl_name LIMIT 0,6";
-// suggest name with matching letter
-$result = mysqli_query($conn,$query);
-if(!empty($result)) {
-?>
-<ul class="list-group"  id="lvl_list">
-<?php
-foreach($result as $level_name) {
-?>
-<li class="list-group-item" onClick="selectCountry('<?php echo $level_name["lvl_name"]; ?>');"><?php echo $level_name["lvl_name"]; ?></li>
-<?php } ?>
-</ul>
-<?php 
-  } 
- } 
-?>`
-## using ajax script.
- 
-`// Add qus lvl autocomplete
-// suggest name with matching letter
-$(document).ready(function(){
-	$("#lvl").keyup(function(){
+#### 1. level suugestion php script 
+    <?php
+          include '../include/connect.php';
+          if(!empty($_POST["keyword"])) {
+          $query ="SELECT * FROM quslevel WHERE lvl_name like '" . $_POST["keyword"] ."%' ORDER BY lvl_name LIMIT 0,6";
+          // suggest name with matching letter
+          $result = mysqli_query($conn,$query);
+          if(!empty($result)) {
+     ?>
+         <ul class="list-group"  id="lvl_list">
+     <?php
+       foreach($result as $level_name) {
+      ?>
+      <li class="list-group-item" onClick="selectCountry('<?php echo $level_name["lvl_name"]; ?>');"><?php echo 
+      $level_name["lvl_name"]; ?></li>
+      <?php } ?>
+     </ul>
+    <?php 
+      } 
+     } 
+    ?>
+ #### 2. Using ajax script
+           
+       // Add qus lvl autocomplete
+       // suggest name with matching letter
+       $(document).ready(function(){
+	    $("#lvl").keyup(function(){
 		$.ajax({
 		type: "POST",
 		url: "../user_management/system/atocmplt_lvl.php",
@@ -112,12 +115,12 @@ $(document).ready(function(){
 			$("#suggesstion-box").show();
 			$("#suggesstion-box").html(data);
 			$("#lvl").css("background","#FFF");
-		}
+		 }
 		});
-	});
-});
-//To select level name
-function selectlvl(val) {
-$("#lvl").val(val);
-$("#suggesstion-box").hide();
-}`
+	    });
+       });
+       //To select level name
+       function selectlvl(val) {
+       $("#lvl").val(val);
+       $("#suggesstion-box").hide();
+    }
