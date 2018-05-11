@@ -3,8 +3,8 @@
 ### installation
 
 1. You download this clone .
-2. Move to localhost root  folder.
-3. Go to `phpmyadmin` and Create a Database `history`;
+2. Move to your localhost root  folder.
+3. Go to your `phpmyadmin` and Create a Database `history`;
 4. Click  `import` tab and click `Chose File` button .
 5. Select `history.sql` from this directory `BasicPhpTutorial\resources\sql`.
 6. After select sql file click `go` 
