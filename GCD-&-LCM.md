@@ -1,8 +1,8 @@
 # GCD & LCM some important logic and codes.
 ## Screenshot
-   <img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/GCD_of_two_number.PNG?raw=true" width="500" height="300">&nbsp;
+   <img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/GCD_of_two_number.PNG?raw=true" width="500" height="300">
 
-##GCD logic
+## GCD logic
     
       while($nmb1!=$nmb2)
      // this loop runing for $nmb1 not equal to $nmb2
@@ -20,7 +20,10 @@
 and last moment we find gcd of two number.
 
 ## LCM logic
-   1.first find two number of gcd.
+## Screenshot
+ <img src="https://github.com/ShadipBanik/BasicPhpTutorial/blob/master/resources/screenshot/LCM_of_two_number.PNG?raw=true" width="500" height="300">
+
+ ###  1.first find two number of gcd.
 
             while($nmb1!=$nmb2)
            // this loop runing for $nmb1 not equal to $nmb2
@@ -39,8 +42,8 @@ and last moment we find gcd of two number.
 
     and last moment we find gcd of two number.
 
-  2. then  multiply result of two number divided by gcd number.
-
-        $gcd=$nmb1; //here store gcd result
-        $lcm=($x*$y)/$gcd;   // here multiply result of two number divided by gcd number.
-    
+  ### 2. then  multiply result of two number divided by gcd number.
+           `
+           $gcd=$nmb1; //here store gcd result
+           $lcm=($x*$y)/$gcd;   // here multiply result of two number divided by gcd number.
+          `
