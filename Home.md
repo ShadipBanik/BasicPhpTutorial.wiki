@@ -2,8 +2,8 @@
 
 ### installation
 
-1. First setup your `Phpmyadmin` .
-2. Then you download or clone this project & keep it localhost root folder.
+1. First setup your `Xampp/wampp` .
+2. Then you download or clone this project & keep it Xampp/wampp root folder 'htdocs'.
 3. Go to your `phpmyadmin` and Create a Database `history`;
 4. Click  `import` tab and click `Chose File` button .
 5. Select `history.sql` from this directory `BasicPhpTutorial\resources\sql`.
